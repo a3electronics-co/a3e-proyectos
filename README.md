@@ -21,10 +21,12 @@ Cada carpeta trae el programa listo para cargar y un README con componentes, con
 | [Reproductor MP3 con Arduino Nano](reproductor-mp3-arduino) | Principiante | https://a3electronics-54165.web.app/proyectos/reproductor-mp3-arduino |
 | [Cámara de vigilancia con Raspberry Pi 5](camara-raspberry-pi-5) | Avanzado | https://a3electronics-54165.web.app/proyectos/camara-raspberry-pi-5 |
 | [Robot seguidor de línea con micro:bit](robot-cutebot-microbit) | Principiante | https://a3electronics-54165.web.app/proyectos/robot-cutebot-microbit |
+| [Asistente de IA por voz con ESP32-S3 (Claude o ChatGPT)](asistente-ia-voz-esp32) | Avanzado | https://a3electronics-54165.web.app/proyectos/asistente-ia-voz-esp32 |
 
 ## Cómo usarlos
 
 - **Arduino y ESP32:** abre el archivo `.ino` en Arduino IDE 2, instala las librerías que indica el encabezado (Herramientas > Administrar bibliotecas) y elige tu placa. Para ESP32 agrega antes el gestor de placas de Espressif.
+- **Servidores en Python** (por ejemplo `asistente-ia-voz-esp32/servidor`): sigue el README del proyecto.
 - **Raspberry Pi:** copia el `.py` a la Raspberry Pi y sigue las instrucciones del encabezado.
 - **micro:bit:** pega `main.ts` en la vista JavaScript de MakeCode con la extensión indicada.
 
